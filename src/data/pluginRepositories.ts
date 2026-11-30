@@ -121,6 +121,14 @@ export const ThirdPartyRepositories: Array<PluginRepository> = [
       'YouTube Metadata': 'https://github.com/ankenyr/jellyfin-youtube-metadata-plugin',
       'Smart Playlist': 'https://github.com/ankenyr/jellyfin-smartplaylist-plugin'
     }
+  },
+  {
+    id: 'gh:Zoraz01/jellyfin-plugin-zorofin',
+    name: 'Zorofin Repo',
+    url: 'https://raw.githubusercontent.com/Zoraz01/jellyfin-plugin-zorofin/main/manifest.json',
+    includes: {
+      Zorofin: 'https://github.com/Zoraz01/jellyfin-plugin-zorofin'
+    }
   }
 ];
 
